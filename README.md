@@ -31,6 +31,7 @@ flowchart LR
 ## Selected Other Repositories
 
 - [**`KYTHEREX-demo-app`**](https://github.com/akaper275/KYTHEREX-demo-app) — Offline-capable PWA demo for Montana/Idaho timber procurement haul, moisture-gap, and bid analysis ([live demo](https://akaper275.github.io/KYTHEREX-demo-app/)).
+- [**`SABLEHARBOR`**](https://github.com/akaper275/SABLEHARBOR) — Synthetic multi-business enterprise simulator with deterministic replay and Gymnasium/audit evaluation environments *(active work in progress)*.
 - [**`STRATHVISION`**](https://github.com/akaper275/STRATHVISION) — Local-first Flutter/Dart + ONNX dual-video athletic technique analysis tool.
 - [**`apple1`**](https://github.com/akaper275/apple1) — Apple-1 / Replica 1 Plus preservation archive and deterministic `py65` 6502 harness.
 
